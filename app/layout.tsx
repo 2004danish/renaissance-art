@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import Navbar from "../components/layout/Navbar";
-
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+import Footer from "../components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Renaissance Art | Premium Interior Design",
-  description: "Elevating the art of living through modern, aesthetic interior design.",
+  title: "Renaissance Art | Construction & Interior Design Studio in Nagpur",
+  description:
+    "Turnkey construction, residential interiors, modular kitchens, commercial offices, and hospitality design in Nagpur.",
 };
 
 export default function RootLayout({
@@ -18,9 +16,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+      <body className="antialiased bg-[#F9F8F6] text-[#1A1A1A]">
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
